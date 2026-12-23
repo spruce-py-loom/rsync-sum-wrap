@@ -1,0 +1,1 @@
+Reads rsync snapshot paths from a unix socket, writes checksum manifest key=value pairs, and exits cleanly when downstream closes on SIGPIPE.
