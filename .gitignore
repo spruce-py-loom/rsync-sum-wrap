@@ -1,0 +1,6 @@
+# rsync-sum-wrap (spruce-py-loom) local ignores
+*.swp
+.env.*.local
+tmp/
+.env
+data/
